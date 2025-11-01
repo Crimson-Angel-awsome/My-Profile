@@ -1,0 +1,86 @@
+/* General styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: aquamarine;
+}
+body {
+    font-family: "Eater", serif;
+}
+/* Header */
+header {
+    background-color: darkgreen;
+    color: darkgreen;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+    justify-content: center ;
+}
+header>p {
+    margin-top: 5px;
+    font-size: 0.8em;
+    font-weight: normal;
+    color: blueviolet;
+    text-align: center;
+    justify-content: center;
+}
+/* Profile Section */
+#profile {
+    align-items: center;
+    padding: 20px;
+    background-color: aquamarine;
+    margin: auto;
+}
+img {
+    display: flex;
+    margin: 0 auto 50px;
+    border-radius: 50px;
+    float: center;
+}
+h2 {
+    margin-bottom: 10px;
+    color: blueviolet;
+    padding: auto;
+    margin: auto;
+    font-size: 1.5rem;
+    font-weight: 900;
+    font-style: oblique;
+}
+ol {
+    margin-left: 20px;
+    display: block;
+    justify-content: center;
+}
+li{
+    padding: auto;
+}
+a {
+    color: red;
+    text-decoration: underline;
+}
+a:hover {
+    color: purple;
+}
+#table-section{
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: powderblue;}
+
+table {
+    width: 100%;
+    background-color: red;
+    text-align: center;
+    text-justify: center;
+    justify-content: center;
+}
+.start{
+    background-color: red;
+}
+#hello p {
+    color: red;
+    font-weight: 900;
+    font-size: 16px;
+}

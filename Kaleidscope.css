@@ -1,0 +1,22 @@
+/* Universal */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: azure;
+}
+img {
+    margin: 0 auto 50px;
+    padding: 10px;
+    border-radius: 100px;
+    float: center;
+    display: flex;
+}
+h1 {
+    color: purple;
+    font-weight: 800;
+    text-align: center;
+    justify-content: center;
+}
+p {
+    font-size: large;
+    text-align: center;
+}

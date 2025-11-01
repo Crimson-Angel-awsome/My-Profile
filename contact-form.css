@@ -1,0 +1,33 @@
+/* Universal */
+body{
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    background-color: lavender;
+}
+form {
+    justify-content: center;
+    justify-items: center;
+    justify-self: center;
+    float: center;
+    padding: 100px;
+    margin: 100px;
+}
+p {
+    font-weight: 800;
+}
+a {
+    font-style: oblique;
+    color: red;
+}
+a:hover {
+    color: gold;
+}
+button {
+    border-radius: 1.5;
+    float: right;
+    color: red;
+    background-color: aqua;
+}
+button:hover {
+    color: purple;
+    background-color: aquamarine;
+}
